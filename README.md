@@ -14,6 +14,6 @@
 
 <img width="870" height="323" alt="image" src="https://github.com/user-attachments/assets/9c0eeea5-8285-497a-9e34-f8d8101f6a7f" />
 
-
 ## Индивидуальная работа 5
 
+<img width="840" height="489" alt="image" src="https://github.com/user-attachments/assets/bda5f4b3-ea3f-46eb-adc5-5d681e124a5e" />
